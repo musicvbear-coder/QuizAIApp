@@ -5,7 +5,7 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F8FAFC"
+    android:background="@color/main_background"
     android:padding="20dp">
 
 
@@ -23,7 +23,7 @@
             android:layout_width="36dp"
             android:layout_height="36dp"
             android:src="@android:drawable/ic_menu_revert"
-            app:tint="#0F172A"
+            app:tint="#344200"
             android:background="?attr/selectableItemBackgroundBorderless"
             android:padding="6dp" />
 
@@ -32,7 +32,7 @@
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:text="Ngân hàng &amp; Lịch sử"
-            android:textColor="#0F172A"
+            android:textColor="#344200"
             android:textSize="20sp"
             android:textStyle="bold"
             android:layout_marginStart="12dp" />
@@ -46,7 +46,7 @@
             android:textColor="@android:color/white"
             android:textSize="12sp"
             android:textStyle="bold"
-            android:backgroundTint="#0F172A"
+            android:backgroundTint="#344200"
             app:cornerRadius="10dp"
             android:paddingHorizontal="10dp" />
     </LinearLayout>
@@ -71,7 +71,7 @@
             android:textColor="@android:color/white"
             android:textSize="13sp"
             android:textStyle="bold"
-            android:backgroundTint="#0F172A"
+            android:backgroundTint="#344200"
             app:cornerRadius="10dp" />
 
         <Button
@@ -80,7 +80,7 @@
             android:layout_height="match_parent"
             android:layout_weight="1"
             android:text=" Ngân hàng câu hỏi"
-            android:textColor="#64748B"
+            android:textColor="#5C6B1F"
             android:textSize="13sp"
             android:backgroundTint="@android:color/transparent"
             app:cornerRadius="10dp" />
@@ -92,7 +92,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Chưa có dữ liệu. Hãy tạo đề AI hoặc nhập file!"
-        android:textColor="#64748B"
+        android:textColor="#5C6B1F"
         android:textSize="14sp"
         android:visibility="gone"
         app:layout_constraintTop_toBottomOf="@id/layoutTabs"

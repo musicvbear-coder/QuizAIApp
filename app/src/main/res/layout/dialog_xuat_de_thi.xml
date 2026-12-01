@@ -27,7 +27,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="⤓  XUẤT ĐỀ THI"
-                android:textColor="#2563EB"
+                android:textColor="#344200"
                 android:textSize="12sp"
                 android:textStyle="bold" />
 
@@ -35,7 +35,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Xuất bản file in ấn &amp; Ma trận"
-                android:textColor="#0F172A"
+                android:textColor="#344200"
                 android:textSize="18sp"
                 android:textStyle="bold"
                 android:layout_marginTop="2dp" />
@@ -47,7 +47,7 @@
             android:layout_height="36dp"
             android:background="#F1F5F9"
             android:src="@android:drawable/ic_menu_close_clear_cancel"
-            app:tint="#64748B"
+            app:tint="#5C6B1F"
             android:padding="8dp" />
     </LinearLayout>
 
@@ -56,7 +56,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Cấu hình định dạng tệp"
-        android:textColor="#475569"
+        android:textColor="#344200"
         android:textSize="14sp"
         android:textStyle="bold"
         android:layout_marginBottom="12dp" />
@@ -68,7 +68,7 @@
         android:layout_height="wrap_content"
         android:orientation="horizontal"
         android:gravity="center_vertical"
-        android:background="#EFF6FF"
+        android:background="#F4F6E1"
         android:padding="16dp"
         android:layout_marginBottom="12dp">
 
@@ -76,7 +76,7 @@
             android:layout_width="32dp"
             android:layout_height="32dp"
             android:src="@android:drawable/ic_menu_edit"
-            app:tint="#2563EB"
+            app:tint="#344200"
             android:layout_marginEnd="12dp" />
 
         <LinearLayout
@@ -89,7 +89,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Microsoft Word (.docx)"
-                android:textColor="#1E40AF"
+                android:textColor="#344200"
                 android:textSize="15sp"
                 android:textStyle="bold" />
 
@@ -97,7 +97,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Chuẩn biên tập và in ấn"
-                android:textColor="#64748B"
+                android:textColor="#5C6B1F"
                 android:textSize="12sp" />
         </LinearLayout>
 
@@ -105,7 +105,7 @@
             android:layout_width="24dp"
             android:layout_height="24dp"
             android:src="@android:drawable/checkbox_on_background"
-            app:tint="#2563EB" />
+            app:tint="#344200" />
     </LinearLayout>
 
     <!-- Format Card 2: PDF .pdf -->
@@ -123,7 +123,7 @@
             android:layout_width="32dp"
             android:layout_height="32dp"
             android:src="@android:drawable/ic_menu_view"
-            app:tint="#64748B"
+            app:tint="#5C6B1F"
             android:layout_marginEnd="12dp" />
 
         <LinearLayout
@@ -136,7 +136,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Tệp PDF (.pdf)"
-                android:textColor="#334155"
+                android:textColor="#344200"
                 android:textSize="15sp"
                 android:textStyle="bold" />
 
@@ -144,7 +144,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Chuẩn chống lệch trang"
-                android:textColor="#64748B"
+                android:textColor="#5C6B1F"
                 android:textSize="12sp" />
         </LinearLayout>
     </LinearLayout>
@@ -154,7 +154,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Tùy chọn in ấn"
-        android:textColor="#475569"
+        android:textColor="#344200"
         android:textSize="14sp"
         android:textStyle="bold"
         android:layout_marginBottom="12dp" />
@@ -164,7 +164,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Xuất cả 4 mã đề hoán vị (101 – 104)"
-        android:textColor="#334155"
+        android:textColor="#344200"
         android:textSize="14sp"
         android:checked="true"
         android:layout_marginBottom="8dp" />
@@ -174,7 +174,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Kèm ma trận đáp án chuẩn cho giáo viên"
-        android:textColor="#334155"
+        android:textColor="#344200"
         android:textSize="14sp"
         android:checked="true"
         android:layout_marginBottom="8dp" />
@@ -184,7 +184,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Kèm phiếu tô trắc nghiệm OMR A4"
-        android:textColor="#334155"
+        android:textColor="#344200"
         android:textSize="14sp"
         android:checked="true"
         android:layout_marginBottom="24dp" />
@@ -198,7 +198,7 @@
         android:textColor="@android:color/white"
         android:textSize="15sp"
         android:textStyle="bold"
-        android:backgroundTint="#2563EB"
+        android:backgroundTint="#344200"
         app:cornerRadius="16dp" />
 
 </LinearLayout>

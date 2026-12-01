@@ -61,7 +61,7 @@ class AiQuizPreviewActivity : AppCompatActivity() {
                 finish()
             }
 
-            // 2. Nút Tạo phòng thi & Chia sẻ Mã
+
             btnTaoPhongThi.setOnClickListener {
                 lifecycleScope.launch {
                     if (deThi != null && questions.isNotEmpty()) {
@@ -76,7 +76,7 @@ class AiQuizPreviewActivity : AppCompatActivity() {
                 }
             }
 
-            // 3. Nút Xuất file đề thi (PDF)
+
             btnXuatFileDeThi.setOnClickListener {
                 lifecycleScope.launch {
                     if (deThi != null && questions.isNotEmpty()) {

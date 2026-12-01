@@ -5,7 +5,7 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F8FAFC"
+    android:background="@color/main_background"
     android:padding="24dp">
 
     <LinearLayout
@@ -31,7 +31,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Kết Quả Bài Thi"
-            android:textColor="#0F172A"
+            android:textColor="#344200"
             android:textSize="24sp"
             android:textStyle="bold"
             android:layout_marginBottom="8dp" />
@@ -40,7 +40,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Chúc mừng bạn đã hoàn thành bài làm trắc nghiệm!"
-            android:textColor="#64748B"
+            android:textColor="#5C6B1F"
             android:textSize="13sp"
             android:layout_marginBottom="28dp" />
 
@@ -63,7 +63,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="TỔNG ĐIỂM"
-                    android:textColor="#64748B"
+                    android:textColor="#5C6B1F"
                     android:textSize="12sp"
                     android:textStyle="bold"
                     android:layout_marginBottom="8dp" />
@@ -72,7 +72,7 @@
                     android:id="@+id/tvScore"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:textColor="#0F172A"
+                    android:textColor="#344200"
                     android:textSize="36sp"
                     android:textStyle="bold"
                     tools:text="10.0 / 10"
@@ -82,7 +82,7 @@
                     android:id="@+id/tvSummary"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:textColor="#16A34A"
+                    android:textColor="#64D084"
                     android:textSize="14sp"
                     android:textStyle="bold"
                     tools:text="Số câu trả lời đúng: 10 / 10 câu" />
@@ -95,7 +95,7 @@
             android:layout_width="match_parent"
             android:layout_height="52dp"
             android:text="🏆  Xem Bảng Xếp Hạng Phòng Thi"
-            android:textColor="#0F172A"
+            android:textColor="#344200"
             android:textSize="15sp"
             android:textStyle="bold"
             android:backgroundTint="#F1F5F9"
@@ -105,6 +105,18 @@
             tools:visibility="visible" />
 
         <Button
+            android:id="@+id/btnViewDetailsAndAi"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="📝 Xem Đáp Án &amp; 🤖 Hỏi Gia Sư AI"
+            android:textColor="#344200"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:backgroundTint="#F1F5F9"
+            app:cornerRadius="14dp"
+            android:layout_marginBottom="12dp" />
+
+        <Button
             android:id="@+id/btnBackHome"
             android:layout_width="match_parent"
             android:layout_height="52dp"
@@ -112,7 +124,7 @@
             android:textColor="@android:color/white"
             android:textSize="16sp"
             android:textStyle="bold"
-            android:backgroundTint="#0F172A"
+            android:backgroundTint="#344200"
             app:cornerRadius="14dp" />
 
     </LinearLayout>

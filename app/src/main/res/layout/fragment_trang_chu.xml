@@ -6,7 +6,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:fillViewport="true"
-    android:background="#F8FAFC">
+    android:background="@color/main_background">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -42,7 +42,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="QuizMaster Mobile"
-                    android:textColor="#0F172A"
+                    android:textColor="#344200"
                     android:textSize="18sp"
                     android:textStyle="bold" />
 
@@ -50,7 +50,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="AI Exam Creator for Teachers"
-                    android:textColor="#475569"
+                    android:textColor="#5C6B1F"
                     android:textSize="12sp"
                     android:textStyle="bold" />
             </LinearLayout>
@@ -58,9 +58,9 @@
             <ImageView
                 android:layout_width="38dp"
                 android:layout_height="38dp"
-                android:background="#E2E8F0"
+                android:background="#CBD5E1"
                 android:src="@android:drawable/ic_popup_reminder"
-                app:tint="#0F172A"
+                app:tint="#344200"
                 android:padding="8dp"
                 android:layout_marginEnd="8dp" />
 
@@ -81,7 +81,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Xin chào,"
-            android:textColor="#64748B"
+            android:textColor="#5C6B1F"
             android:textSize="14sp" />
 
         <TextView
@@ -89,7 +89,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Thầy Đặng Kỳ Vĩ 👋"
-            android:textColor="#0F172A"
+            android:textColor="#344200"
             android:textSize="22sp"
             android:textStyle="bold"
             android:layout_marginBottom="20dp" />
@@ -108,7 +108,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="✨ TRỢ LÝ GEMINI AI · SINH ĐỀ NHANH"
-                android:textColor="#94A3B8"
+                android:textColor="#B4C954"
                 android:textSize="11sp"
                 android:textStyle="bold"
                 android:layout_marginBottom="8dp" />
@@ -126,7 +126,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Nhập chủ đề bất kỳ hoặc tải tệp tài liệu để Gemini AI biên soạn câu hỏi trắc nghiệm kèm đáp án và lời giải chi tiết."
-                android:textColor="#94A3B8"
+                android:textColor="#E3E3C0"
                 android:textSize="13sp"
                 android:lineSpacingExtra="2dp"
                 android:layout_marginBottom="20dp" />
@@ -136,10 +136,10 @@
                 android:layout_width="match_parent"
                 android:layout_height="50dp"
                 android:text="✨  Bắt đầu tạo đề ngay  →"
-                android:textColor="#0F172A"
+                android:textColor="#344200"
                 android:textSize="15sp"
                 android:textStyle="bold"
-                android:backgroundTint="@android:color/white"
+                android:backgroundTint="#B4C954"
                 app:cornerRadius="20dp" />
 
         </LinearLayout>
@@ -157,7 +157,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="🔑 Vào phòng thi bằng Mã"
-                android:textColor="#0F172A"
+                android:textColor="#344200"
                 android:textSize="16sp"
                 android:textStyle="bold"
                 android:layout_marginBottom="12dp" />
@@ -175,8 +175,8 @@
                     android:layout_weight="1"
                     android:background="@drawable/bg_chip_gray_unselected"
                     android:hint="Nhập Mã phòng (VD: 839210)"
-                    android:textColor="#0F172A"
-                    android:textColorHint="#94A3B8"
+                    android:textColor="#344200"
+                    android:textColorHint="#5C6B1F"
                     android:paddingHorizontal="16dp"
                     android:textSize="14sp"
                     android:inputType="number"
@@ -190,7 +190,7 @@
                     android:textColor="@android:color/white"
                     android:textSize="14sp"
                     android:textStyle="bold"
-                    android:backgroundTint="#0F172A"
+                    android:backgroundTint="#344200"
                     app:cornerRadius="12dp" />
             </LinearLayout>
         </LinearLayout>
@@ -208,7 +208,7 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:text="Đề thi &amp; Lịch sử gần đây"
-                android:textColor="#0F172A"
+                android:textColor="#344200"
                 android:textSize="17sp"
                 android:textStyle="bold" />
 
@@ -217,7 +217,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Xem tất cả &gt;"
-                android:textColor="#0F172A"
+                android:textColor="#344200"
                 android:textSize="13sp"
                 android:textStyle="bold" />
         </LinearLayout>

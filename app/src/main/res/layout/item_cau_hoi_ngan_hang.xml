@@ -29,7 +29,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:background="@drawable/bg_chip_gray_unselected"
-                android:textColor="#0F172A"
+                android:textColor="#344200"
                 android:textSize="11sp"
                 android:textStyle="bold"
                 android:paddingHorizontal="8dp"
@@ -46,7 +46,7 @@
                 android:layout_width="24dp"
                 android:layout_height="24dp"
                 android:src="@android:drawable/ic_menu_delete"
-                app:tint="#64748B"
+                app:tint="#5C6B1F"
                 android:background="?attr/selectableItemBackgroundBorderless"
                 android:padding="2dp" />
         </LinearLayout>
@@ -56,7 +56,7 @@
             android:id="@+id/tvBankQuestionContent"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:textColor="#0F172A"
+            android:textColor="#344200"
             android:textSize="15sp"
             android:textStyle="bold"
             android:lineSpacingExtra="3dp"
@@ -68,7 +68,7 @@
             android:id="@+id/tvBankCorrectAnswer"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:textColor="#16A34A"
+            android:textColor="#64D084"
             android:textSize="13sp"
             android:textStyle="bold"
             android:layout_marginBottom="8dp"
@@ -79,7 +79,7 @@
             android:id="@+id/tvBankSubjectInfo"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:textColor="#64748B"
+            android:textColor="#5C6B1F"
             android:textSize="12sp"
             tools:text="Môn học · Chương" />
 

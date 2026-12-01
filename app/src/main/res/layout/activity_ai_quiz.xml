@@ -5,7 +5,7 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F8FAFC">
+    android:background="@color/main_background">
 
     <!-- Top Header Bar -->
     <LinearLayout
@@ -22,7 +22,7 @@
             android:layout_width="36dp"
             android:layout_height="36dp"
             android:src="@android:drawable/ic_menu_revert"
-            app:tint="#0F172A"
+            app:tint="#344200"
             android:background="?attr/selectableItemBackgroundBorderless"
             android:padding="6dp" />
 
@@ -31,7 +31,7 @@
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:text="Tạo đề thi bằng AI"
-            android:textColor="#0F172A"
+            android:textColor="#344200"
             android:textSize="20sp"
             android:textStyle="bold"
             android:layout_marginStart="12dp" />
@@ -49,7 +49,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Biên soạn câu hỏi tự động"
-            android:textColor="#0F172A"
+            android:textColor="#344200"
             android:textSize="22sp"
             android:textStyle="bold"
             android:layout_marginBottom="8dp" />
@@ -58,7 +58,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Nhập chủ đề hoặc Tải lên tệp tài liệu (.docx, .pdf, .txt) để Gemini AI sinh đề trắc nghiệm sát bài học."
-            android:textColor="#64748B"
+            android:textColor="#5C6B1F"
             android:textSize="13sp"
             android:lineSpacingExtra="2dp"
             android:layout_marginBottom="24dp" />
@@ -78,7 +78,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="40dp"
                 android:text="📎 Tải tài liệu"
-                android:textColor="#0F172A"
+                android:textColor="#344200"
                 android:textSize="12sp"
                 android:textStyle="bold"
                 android:backgroundTint="#F1F5F9"
@@ -90,7 +90,7 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:text="Chưa chọn tài liệu đính kèm"
-                android:textColor="#64748B"
+                android:textColor="#5C6B1F"
                 android:textSize="12sp"
                 android:layout_marginStart="12dp"
                 android:singleLine="true"
@@ -105,8 +105,8 @@
             app:boxCornerRadiusTopEnd="12dp"
             app:boxCornerRadiusBottomStart="12dp"
             app:boxCornerRadiusBottomEnd="12dp"
-            app:boxStrokeColor="#0F172A"
-            app:hintTextColor="#0F172A"
+            app:boxStrokeColor="#344200"
+            app:hintTextColor="#344200"
             android:layout_marginBottom="16dp">
 
             <com.google.android.material.textfield.TextInputEditText
@@ -115,7 +115,7 @@
                 android:layout_height="54dp"
                 android:hint="Chủ đề / Nội dung bài học (VD: Lịch sử VN)"
                 android:inputType="text"
-                android:textColor="#0F172A"
+                android:textColor="#344200"
                 android:textSize="14sp" />
         </com.google.android.material.textfield.TextInputLayout>
 
@@ -127,8 +127,8 @@
             app:boxCornerRadiusTopEnd="12dp"
             app:boxCornerRadiusBottomStart="12dp"
             app:boxCornerRadiusBottomEnd="12dp"
-            app:boxStrokeColor="#0F172A"
-            app:hintTextColor="#0F172A"
+            app:boxStrokeColor="#344200"
+            app:hintTextColor="#344200"
             android:layout_marginBottom="24dp">
 
             <com.google.android.material.textfield.TextInputEditText
@@ -137,7 +137,7 @@
                 android:layout_height="54dp"
                 android:hint="Số lượng câu hỏi (VD: 10)"
                 android:inputType="number"
-                android:textColor="#0F172A"
+                android:textColor="#344200"
                 android:textSize="14sp" />
         </com.google.android.material.textfield.TextInputLayout>
 
@@ -149,7 +149,7 @@
             android:textColor="@android:color/white"
             android:textSize="16sp"
             android:textStyle="bold"
-            android:backgroundTint="#0F172A"
+            android:backgroundTint="#344200"
             app:cornerRadius="14dp"
             android:layout_marginBottom="12dp" />
 
@@ -158,10 +158,10 @@
             android:layout_width="match_parent"
             android:layout_height="48dp"
             android:text="⚡ Tạo đề mẫu offline"
-            android:textColor="#0F172A"
+            android:textColor="#344200"
             android:textSize="14sp"
             android:textStyle="bold"
-            android:backgroundTint="#E2E8F0"
+            android:backgroundTint="#B4C954"
             app:cornerRadius="12dp"
             android:layout_marginBottom="20dp" />
 
@@ -171,7 +171,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_gravity="center"
-            android:indeterminateTint="#0F172A"
+            android:indeterminateTint="#344200"
             android:visibility="gone"
             tools:visibility="visible" />
 

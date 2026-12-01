@@ -232,6 +232,12 @@ class QuizActivity : AppCompatActivity() {
         countDownTimer?.cancel()
         val (soCauDung, tongDiem) = viewModel.tinhKetQua()
 
+        val userAnswersList = ArrayList<String>()
+        val questions = viewModel.cauHoiList.value
+        for (i in questions.indices) {
+            userAnswersList.add(viewModel.layDapAnUser(i) ?: "")
+        }
+
         lifecycleScope.launch {
             val dao = KetNoiCoSoDuLieu.layInstance(applicationContext).truyVanDeThiDao()
             dao.capNhatDiemSo(idDeThi, tongDiem)
@@ -248,6 +254,7 @@ class QuizActivity : AppCompatActivity() {
                 putExtra("EXTRA_SO_CAU_DUNG", soCauDung)
                 putExtra("EXTRA_TONG_DIEM", tongDiem)
                 putExtra("EXTRA_TONG_CAU", viewModel.cauHoiList.value.size)
+                putStringArrayListExtra("EXTRA_USER_ANSWERS", userAnswersList)
             }
             startActivity(intent)
             finish()

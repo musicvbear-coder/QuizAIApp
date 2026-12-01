@@ -5,7 +5,7 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F8FAFC"
+    android:background="@color/main_background"
     android:padding="24dp">
 
     <LinearLayout
@@ -31,7 +31,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Đăng Nhập"
-            android:textColor="#0F172A"
+            android:textColor="#344200"
             android:textSize="24sp"
             android:textStyle="bold"
             android:layout_marginBottom="6dp" />
@@ -40,7 +40,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Chào mừng bạn quay trở lại với QuizMaster Mobile"
-            android:textColor="#64748B"
+            android:textColor="#5C6B1F"
             android:textSize="13sp"
             android:layout_marginBottom="32dp" />
 
@@ -52,8 +52,8 @@
             app:boxCornerRadiusTopEnd="12dp"
             app:boxCornerRadiusBottomStart="12dp"
             app:boxCornerRadiusBottomEnd="12dp"
-            app:boxStrokeColor="#0F172A"
-            app:hintTextColor="#0F172A"
+            app:boxStrokeColor="#344200"
+            app:hintTextColor="#344200"
             android:layout_marginBottom="16dp">
 
             <com.google.android.material.textfield.TextInputEditText
@@ -62,7 +62,7 @@
                 android:layout_height="54dp"
                 android:hint="Email tài khoản"
                 android:inputType="textEmailAddress"
-                android:textColor="#0F172A"
+                android:textColor="#344200"
                 android:textSize="14sp" />
         </com.google.android.material.textfield.TextInputLayout>
 
@@ -74,8 +74,8 @@
             app:boxCornerRadiusTopEnd="12dp"
             app:boxCornerRadiusBottomStart="12dp"
             app:boxCornerRadiusBottomEnd="12dp"
-            app:boxStrokeColor="#0F172A"
-            app:hintTextColor="#0F172A"
+            app:boxStrokeColor="#344200"
+            app:hintTextColor="#344200"
             app:passwordToggleEnabled="true"
             android:layout_marginBottom="24dp">
 
@@ -85,7 +85,7 @@
                 android:layout_height="54dp"
                 android:hint="Mật khẩu"
                 android:inputType="textPassword"
-                android:textColor="#0F172A"
+                android:textColor="#344200"
                 android:textSize="14sp" />
         </com.google.android.material.textfield.TextInputLayout>
 
@@ -97,7 +97,7 @@
             android:textColor="@android:color/white"
             android:textSize="16sp"
             android:textStyle="bold"
-            android:backgroundTint="#0F172A"
+            android:backgroundTint="#344200"
             app:cornerRadius="14dp"
             android:layout_marginBottom="20dp" />
 
@@ -106,7 +106,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Chưa có tài khoản? Đăng ký ngay"
-            android:textColor="#0F172A"
+            android:textColor="#344200"
             android:textSize="14sp"
             android:textStyle="bold"
             android:padding="8dp" />

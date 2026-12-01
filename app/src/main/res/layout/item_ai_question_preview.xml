@@ -20,7 +20,7 @@
             android:id="@+id/tvQuestionContent"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:textColor="#0F172A"
+            android:textColor="#344200"
             android:textSize="15sp"
             android:textStyle="bold"
             android:lineSpacingExtra="3dp"
@@ -55,7 +55,7 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:textColor="#0F172A"
+                android:textColor="#344200"
                 android:textSize="14sp"
                 tools:text="Nội dung đáp án A" />
 
@@ -64,7 +64,7 @@
                 android:layout_width="20dp"
                 android:layout_height="20dp"
                 android:src="@android:drawable/checkbox_on_background"
-                app:tint="#16A34A"
+                app:tint="#64D084"
                 android:visibility="gone" />
         </LinearLayout>
 
@@ -96,7 +96,7 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:textColor="#0F172A"
+                android:textColor="#344200"
                 android:textSize="14sp"
                 tools:text="Nội dung đáp án B" />
 
@@ -105,7 +105,7 @@
                 android:layout_width="20dp"
                 android:layout_height="20dp"
                 android:src="@android:drawable/checkbox_on_background"
-                app:tint="#16A34A"
+                app:tint="#64D084"
                 android:visibility="gone" />
         </LinearLayout>
 
@@ -137,7 +137,7 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:textColor="#0F172A"
+                android:textColor="#344200"
                 android:textSize="14sp"
                 tools:text="Nội dung đáp án C" />
 
@@ -146,7 +146,7 @@
                 android:layout_width="20dp"
                 android:layout_height="20dp"
                 android:src="@android:drawable/checkbox_on_background"
-                app:tint="#16A34A"
+                app:tint="#64D084"
                 android:visibility="gone" />
         </LinearLayout>
 
@@ -178,7 +178,7 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:textColor="#0F172A"
+                android:textColor="#344200"
                 android:textSize="14sp"
                 tools:text="Nội dung đáp án D" />
 
@@ -187,7 +187,7 @@
                 android:layout_width="20dp"
                 android:layout_height="20dp"
                 android:src="@android:drawable/checkbox_on_background"
-                app:tint="#16A34A"
+                app:tint="#64D084"
                 android:visibility="gone" />
         </LinearLayout>
 
@@ -196,7 +196,7 @@
             android:id="@+id/tvExplanation"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:textColor="#475569"
+            android:textColor="#5C6B1F"
             android:textSize="13sp"
             tools:text="Giải thích chi tiết..." />
 

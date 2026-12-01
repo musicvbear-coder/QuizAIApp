@@ -5,7 +5,7 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F8FAFC">
+    android:background="@color/main_background">
 
     <ScrollView
         android:layout_width="match_parent"
@@ -56,7 +56,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="Đề thi AI đã tạo xong"
-                    android:textColor="#0F172A"
+                    android:textColor="#344200"
                     android:textSize="22sp"
                     android:textStyle="bold"
                     android:layout_marginBottom="4dp" />
@@ -65,7 +65,7 @@
                     android:id="@+id/tvExamInfo"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:textColor="#64748B"
+                    android:textColor="#5C6B1F"
                     android:textSize="12sp"
                     tools:text="Chủ đề: Mạng máy tính · 10 câu · Hỗn hợp · Gợi ý: 15 phút" />
             </LinearLayout>
@@ -98,7 +98,7 @@
             android:textColor="@android:color/white"
             android:textSize="15sp"
             android:textStyle="bold"
-            android:backgroundTint="#059669"
+            android:backgroundTint="#64D084"
             app:cornerRadius="14dp"
             android:layout_marginBottom="8dp" />
 
@@ -110,7 +110,7 @@
             android:textColor="@android:color/white"
             android:textSize="15sp"
             android:textStyle="bold"
-            android:backgroundTint="#2563EB"
+            android:backgroundTint="#344200"
             app:cornerRadius="14dp"
             android:layout_marginBottom="8dp" />
 
@@ -119,7 +119,7 @@
             android:layout_width="match_parent"
             android:layout_height="48dp"
             android:text="📥  Xuất file đề thi"
-            android:textColor="#0F172A"
+            android:textColor="#344200"
             android:textSize="15sp"
             android:textStyle="bold"
             android:backgroundTint="#F1F5F9"
@@ -131,10 +131,10 @@
             android:layout_width="match_parent"
             android:layout_height="48dp"
             android:text="💾  Lưu vào Ngân hàng câu hỏi"
-            android:textColor="@android:color/white"
+            android:textColor="#344200"
             android:textSize="15sp"
             android:textStyle="bold"
-            android:backgroundTint="#0F172A"
+            android:backgroundTint="#B4C954"
             app:cornerRadius="14dp"
             android:layout_marginBottom="8dp" />
 
@@ -143,7 +143,7 @@
             android:layout_width="match_parent"
             android:layout_height="44dp"
             android:text="🔄  Tạo lại"
-            android:textColor="#64748B"
+            android:textColor="#5C6B1F"
             android:textSize="14sp"
             android:backgroundTint="#F1F5F9"
             app:cornerRadius="14dp"
@@ -154,7 +154,7 @@
             android:layout_width="match_parent"
             android:layout_height="44dp"
             android:text="🏠  Quay về trang chủ"
-            android:textColor="#0F172A"
+            android:textColor="#344200"
             android:textSize="14sp"
             android:textStyle="bold"
             android:backgroundTint="#F1F5F9"

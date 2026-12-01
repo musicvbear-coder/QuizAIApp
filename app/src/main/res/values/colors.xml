@@ -1,5 +1,26 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Custom Color Palette -->
+    <!-- Main Background Color -->
+    <color name="main_background">#E3E3C0</color>
+
+    <!-- Auxiliary Color 1 (Bright Olive / Lime Accent) -->
+    <color name="auxiliary_1">#B4C954</color>
+
+    <!-- Auxiliary Color 2 (Dark Olive / Contrast Text) -->
+    <color name="auxiliary_2">#344200</color>
+
+    <!-- Auxiliary Color 3 (Vivid Green / Success) -->
+    <color name="auxiliary_3">#64D084</color>
+
+    <!-- Functional Color Aliases -->
+    <color name="primary_dark">#344200</color>
+    <color name="primary_accent">#B4C954</color>
+    <color name="text_primary">#344200</color>
+    <color name="text_secondary">#5C6B1F</color>
+    <color name="surface_light">#F4F4E6</color>
+
+    <!-- Basic Colors -->
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
 </resources>

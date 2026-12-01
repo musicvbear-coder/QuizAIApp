@@ -40,7 +40,7 @@
                 android:id="@+id/tvStudentName"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:textColor="#0F172A"
+                android:textColor="#344200"
                 android:textSize="15sp"
                 android:textStyle="bold"
                 tools:text="Thầy Đặng Kỳ Vĩ" />
@@ -49,7 +49,7 @@
                 android:id="@+id/tvSubmitTime"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:textColor="#64748B"
+                android:textColor="#5C6B1F"
                 android:textSize="12sp"
                 tools:text="Nộp lúc: 10/10 14:30" />
         </LinearLayout>
@@ -59,7 +59,7 @@
             android:id="@+id/tvStudentScore"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:textColor="#16A34A"
+            android:textColor="#64D084"
             android:textSize="18sp"
             android:textStyle="bold"
             tools:text="10.0 / 10" />

@@ -27,7 +27,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="🏆 BẢNG XẾP HẠNG THỰC TẾ"
-                android:textColor="#0F172A"
+                android:textColor="#344200"
                 android:textSize="12sp"
                 android:textStyle="bold" />
 
@@ -36,7 +36,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Mã phòng thi: #..."
-                android:textColor="#0F172A"
+                android:textColor="#344200"
                 android:textSize="18sp"
                 android:textStyle="bold"
                 android:layout_marginTop="2dp" />
@@ -48,7 +48,7 @@
             android:layout_height="36dp"
             android:background="#F1F5F9"
             android:src="@android:drawable/ic_menu_close_clear_cancel"
-            app:tint="#64748B"
+            app:tint="#5C6B1F"
             android:padding="8dp" />
     </LinearLayout>
 
@@ -57,7 +57,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Chưa có thí sinh nào nộp bài trong phòng này."
-        android:textColor="#64748B"
+        android:textColor="#5C6B1F"
         android:textSize="14sp"
         android:layout_gravity="center"
         android:visibility="gone"

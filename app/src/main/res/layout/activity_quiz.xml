@@ -5,7 +5,7 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F8FAFC">
+    android:background="@color/main_background">
 
     <!-- Top Bar -->
     <LinearLayout
@@ -22,7 +22,7 @@
             android:layout_width="36dp"
             android:layout_height="36dp"
             android:src="@android:drawable/ic_menu_close_clear_cancel"
-            app:tint="#0F172A"
+            app:tint="#344200"
             android:background="?attr/selectableItemBackgroundBorderless"
             android:padding="6dp" />
 
@@ -32,7 +32,7 @@
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:gravity="center"
-            android:textColor="#0F172A"
+            android:textColor="#344200"
             android:textSize="18sp"
             android:textStyle="bold"
             tools:text="Câu 1 / 10" />
@@ -55,8 +55,8 @@
         style="?android:attr/progressBarStyleHorizontal"
         android:layout_width="match_parent"
         android:layout_height="6dp"
-        android:progressTint="#0F172A"
-        android:progressBackgroundTint="#E2E8F0"
+        android:progressTint="#344200"
+        android:progressBackgroundTint="#CBD5E1"
         app:layout_constraintTop_toBottomOf="@id/topBar" />
 
     <ScrollView
@@ -90,7 +90,7 @@
                         android:id="@+id/tvQuizQuestionContent"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:textColor="#0F172A"
+                        android:textColor="#344200"
                         android:textSize="17sp"
                         android:textStyle="bold"
                         android:lineSpacingExtra="4dp"
@@ -125,7 +125,7 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
-                            android:textColor="#0F172A"
+                            android:textColor="#344200"
                             android:textSize="15sp"
                             tools:text="Nội dung phương án A" />
                     </LinearLayout>
@@ -158,7 +158,7 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
-                            android:textColor="#0F172A"
+                            android:textColor="#344200"
                             android:textSize="15sp"
                             tools:text="Nội dung phương án B" />
                     </LinearLayout>
@@ -191,7 +191,7 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
-                            android:textColor="#0F172A"
+                            android:textColor="#344200"
                             android:textSize="15sp"
                             tools:text="Nội dung phương án C" />
                     </LinearLayout>
@@ -223,7 +223,7 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
-                            android:textColor="#0F172A"
+                            android:textColor="#344200"
                             android:textSize="15sp"
                             tools:text="Nội dung phương án D" />
                     </LinearLayout>
@@ -250,7 +250,7 @@
             android:layout_height="48dp"
             android:layout_weight="1"
             android:text="←  Câu trước"
-            android:textColor="#0F172A"
+            android:textColor="#344200"
             android:textSize="14sp"
             android:backgroundTint="#F1F5F9"
             app:cornerRadius="14dp"
@@ -265,7 +265,7 @@
             android:textColor="@android:color/white"
             android:textSize="14sp"
             android:textStyle="bold"
-            android:backgroundTint="#0F172A"
+            android:backgroundTint="#344200"
             app:cornerRadius="14dp" />
     </LinearLayout>
 

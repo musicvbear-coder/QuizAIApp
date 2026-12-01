@@ -371,7 +371,8 @@ class GeminiRepository(
         modelName: String,
         cleanKey: String,
         promptText: String,
-        pdfBytes: ByteArray?
+        pdfBytes: ByteArray?,
+        isJsonOutput: Boolean = true
     ): Pair<Int, String> {
         val urlString = "https://generativelanguage.googleapis.com/v1beta/models/$modelName:generateContent"
         val url = URL(urlString)
@@ -385,7 +386,9 @@ class GeminiRepository(
 
         val requestBody = JSONObject().apply {
             val genConfig = JSONObject().apply {
-                put("responseMimeType", "application/json")
+                if (isJsonOutput) {
+                    put("responseMimeType", "application/json")
+                }
                 put("maxOutputTokens", 8192)
             }
             put("generationConfig", genConfig)
@@ -638,4 +641,102 @@ class GeminiRepository(
         SampleQ("Đâu là ứng dụng thực tế phổ biến nhất của '$topic'?", "A. Tối ưu hóa quy trình làm việc", "B. Giải quyết bài toán phân tích dữ liệu", "C. Nâng cao hiệu suất xử lý hệ thống", "D. Cả A, B và C", "D", "Tất cả các phương án trên đều là ứng dụng thực tế quan trọng của $topic."),
         SampleQ("Khi học và làm bài tập về '$topic', bước đầu tiên cần làm là gì?", "A. Nắm vững khái niệm và công thức nền tảng", "B. Làm ngay bài tập nâng cao", "C. Bỏ qua lý thuyết", "D. Chỉ học thuộc đáp án", "A", "Hiểu rõ khái niệm nền tảng là bước bắt buộc để làm tốt bài tập $topic.")
     )
+
+    suspend fun hoiGiaSuAi(
+        cauHoi: ChiTietCauHoiAi,
+        cauHoiNguoiDung: String
+    ): Result<String> {
+        return withContext(Dispatchers.IO) {
+            try {
+                val cleanKey = apiKey.trim()
+                if (cleanKey.isBlank() || cleanKey == "YOUR_GEMINI_API_KEY_HERE") {
+                    return@withContext Result.failure(Exception("⚠️ Chưa cấu hình GEMINI_API_KEY. Vui lòng kiểm tra khóa API của bạn!"))
+                }
+
+                val promptText = """
+                    Bạn là một Gia Sư AI thông minh, thân thiện, ân cần và giàu kinh nghiệm sư phạm.
+                    Nhiệm vụ của bạn là tư vấn và giải đáp thắc mắc cho học sinh về câu hỏi trắc nghiệm dưới đây.
+
+                    THÔNG TIN CÂU HỎI TRẮC NGHIỆM:
+                    - Nội dung câu hỏi: "${cauHoi.noiDungCauHoi}"
+                    - Phương án A: "${cauHoi.phuongAnA}"
+                    - Phương án B: "${cauHoi.phuongAnB}"
+                    - Phương án C: "${cauHoi.phuongAnC}"
+                    - Phương án D: "${cauHoi.phuongAnD}"
+                    - Đáp án đúng: "${cauHoi.dapAnChinhXac}"
+                    - Lời giải thích sơ bộ: "${cauHoi.loiGiaiThich}"
+
+                    THẮC MẮC CỦA HỌC SINH:
+                    "$cauHoiNguoiDung"
+
+                    YÊU CẦU TRẢ LỜI:
+                    1. Trả lời bằng tiếng Việt ân cần, động viên, dễ hiểu chuẩn sư phạm.
+                    2. Phân tích đi thẳng vào trọng tâm, giải thích rõ lý do tại sao đáp án đúng lại đúng và các phương án khác chưa chính xác.
+                    3. Đưa ra mẹo nhớ hoặc ví dụ minh họa sinh động nếu thích hợp.
+                    4. Trả lời dưới dạng văn bản tự nhiên, KHÔNG trả về dạng JSON hay ký tự ngoặc nhọn.
+                """.trimIndent()
+
+                val modelToTry = lastWorkingModel ?: "gemini-3-flash-preview"
+                val (code, rawBody) = goiApiGenerateContent(modelToTry, cleanKey, promptText, null, isJsonOutput = false)
+                if (code == 200) {
+                    val text = extractTextFromGeminiResponse(rawBody)
+                    val cleanText = formatAiResponseText(text)
+                    if (cleanText.isNotBlank()) {
+                        return@withContext Result.success(cleanText)
+                    }
+                }
+                Result.failure(Exception("⚠️ Không thể kết nối dịch vụ AI (Mã lỗi $code). Vui lòng kiểm tra kết nối Internet của bạn!"))
+            } catch (e: Exception) {
+                Result.failure(Exception("⚠️ Không thể kết nối dịch vụ AI. Vui lòng kiểm tra kết nối Internet của bạn!"))
+            }
+        }
+    }
+
+    private fun formatAiResponseText(rawText: String): String {
+        val trimmed = rawText.trim()
+        if (!trimmed.startsWith("{") && !trimmed.startsWith("[")) {
+            return trimmed
+        }
+        return try {
+            val json = JSONObject(trimmed)
+            val phanHoi = json.optJSONObject("phan_hoi_gia_su")
+            if (phanHoi != null) {
+                val sb = StringBuilder()
+                val keys = phanHoi.keys()
+                while (keys.hasNext()) {
+                    val key = keys.next()
+                    val valStr = phanHoi.optString(key, "")
+                    if (valStr.isNotBlank()) {
+                        if (sb.isNotEmpty()) sb.append("\n\n")
+                        sb.append(valStr)
+                    }
+                }
+                if (sb.isNotBlank()) return sb.toString()
+            }
+
+            val sb = StringBuilder()
+            val keys = json.keys()
+            while (keys.hasNext()) {
+                val key = keys.next()
+                val item = json.opt(key)
+                if (item is String && item.isNotBlank()) {
+                    if (sb.isNotEmpty()) sb.append("\n\n")
+                    sb.append(item)
+                } else if (item is JSONObject) {
+                    val subKeys = item.keys()
+                    while (subKeys.hasNext()) {
+                        val subKey = subKeys.next()
+                        val subVal = item.optString(subKey, "")
+                        if (subVal.isNotBlank()) {
+                            if (sb.isNotEmpty()) sb.append("\n\n")
+                            sb.append(subVal)
+                        }
+                    }
+                }
+            }
+            if (sb.isNotBlank()) sb.toString() else trimmed
+        } catch (e: Exception) {
+            trimmed.replace(Regex("[{}\"\\[\\]]"), "").trim()
+        }
+    }
 }
